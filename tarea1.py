@@ -48,4 +48,5 @@ else:
     col_a.metric("Subtotal", f"${neto:.2f}")
     col_b.metric("Impuesto (15%)", f"${impuesto:.2f}")
 
-col_c.metric("Total", f"${total:.2f}").
+col_c.metric("Total", f"${total:.2f}")
+
