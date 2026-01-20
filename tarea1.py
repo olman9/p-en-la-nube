@@ -47,4 +47,5 @@ else:
     col_a, col_b, col_c = st.columns(3)
     col_a.metric("Subtotal", f"${neto:.2f}")
     col_b.metric("Impuesto (15%)", f"${impuesto:.2f}")
-    col_c.metric("Total", f"${total:.
+
+col_c.metric("Total", f"${total:.2f}").
